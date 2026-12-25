@@ -1,4 +1,4 @@
-# Advanced Network Project
+# Enterprise Network Project
 
 **Enterprise Network Design & Implementation — Cisco Packet Tracer**
 
