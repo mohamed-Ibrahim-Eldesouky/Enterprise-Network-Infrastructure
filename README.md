@@ -288,26 +288,3 @@ These are suggested verification commands for reviewing the configurations descr
 | Redundancy | Redundant links, STP, and HSRP/VRRP |
 
 ---
-
-## Notes
-
-- This README is a Markdown conversion of the supplied **Advanced Network Project Technical Documentation**.
-- Configuration snippets are examples included in the source document; they are not full device configurations.
-- The NAT example contains the placeholder `<public-ip>`, which must be replaced with the actual address in a real configuration.
-- The original document includes Packet Tracer topology and connectivity screenshots. Add the relevant `.pkt` project file and screenshots to this repository if you want visitors to reproduce and inspect the implementation.
-
-## Repository Contents
-
-A suggested GitHub repository structure:
-
-```text
-Advanced-Network-Project/
-├── README.md
-├── packet-tracer/
-│   └── advanced-network-project.pkt
-└── screenshots/
-    ├── network-topology.png
-    └── connectivity-tests.png
-```
-
-*The `.pkt` file and screenshots above are suggested repository assets; include them only if you have them.*
